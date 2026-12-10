@@ -1,6 +1,6 @@
 cask "defi" do
-  version "0.13.0"
-  sha256 "5a03824f3df348e7ee1e659a60e42d6d32378c4e076c5f51601a09dc691ff404"
+  version "0.13.1"
+  sha256 "78c201e880c339bde7c0d7b5667a7ca162bdb6d9c870d2d0629ccf7a1a0e3449"
 
   url "https://github.com/qeude/Defi/releases/download/v#{version}/Defi-v#{version}.zip"
   name "Defi"
