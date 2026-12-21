@@ -4,18 +4,18 @@ Homebrew packages maintained by [qeude](https://github.com/qeude).
 
 ## Defi
 
-Install the public alpha:
+Install the public beta:
 
 ```sh
 brew install --cask qeude/tap/defi
 ```
 
-Requires Apple Silicon and macOS 15.4 or newer. Defi is an experimental alpha,
+Requires Apple Silicon and macOS 15.4 or newer. Defi is in beta,
 signed with a self-signed certificate and not notarized. The Cask removes
 quarantine from the installed app. Only install if you trust this source.
 
-Open Defi, grant Accessibility permission, then reopen it. Existing settings
-are preserved; no configuration file is required. See the
+Open Defi and grant Accessibility permission. Existing settings are preserved;
+no configuration file is required. See the
 [Defi README](https://github.com/qeude/Defi) for shortcuts and configuration.
 
 ```sh

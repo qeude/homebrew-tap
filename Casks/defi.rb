@@ -46,13 +46,13 @@ cask "defi" do
   ]
 
   caveats <<~EOS
-    Defi is an experimental alpha for macOS 15.4 or newer and Apple Silicon.
+    Defi is in beta, for macOS 15.4 or newer and Apple Silicon.
     It is signed with a self-signed certificate and is not notarized.
     This Cask removes quarantine from Defi.app to allow it to open.
 
     Open Defi and grant Accessibility access in System Settings.
     Defi starts managing windows automatically, without a restart.
     Configuration is optional at ~/.config/defi/config.toml.
-    Enable Launch at Login from Defi's menu bar if desired.
+    To start Defi with macOS, turn on Launch Defi at login in Settings > General.
   EOS
 end
