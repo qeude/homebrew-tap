@@ -1,6 +1,6 @@
 cask "stillset" do
-  version "0.2.0"
-  sha256 "1d72878cba5faae1c71805482fec5879cd09cb3b098a718d16daf4d06ca042cf"
+  version "0.3.0"
+  sha256 "6eb5bcad3a863ef7b0ad3b5a002249f1dc2c021f0d52ee26f583211824ff79dc"
 
   url "https://github.com/qeude/Stillset/releases/download/v#{version}/Stillset-v#{version}.zip"
   name "Stillset"
